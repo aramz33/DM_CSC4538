@@ -1,0 +1,44 @@
+{
+  "Profil_A": [
+    {
+      "id_offre": "aramsis_139",
+      "score": 0.3325
+    },
+    {
+      "id_offre": "aramsis_14",
+      "score": 0.3073
+    },
+    {
+      "id_offre": "aramsis_51",
+      "score": 0.3067
+    }
+  ],
+  "Profil_B": [
+    {
+      "id_offre": "aramsis_147",
+      "score": 0.3329
+    },
+    {
+      "id_offre": "aramsis_58",
+      "score": 0.3052
+    },
+    {
+      "id_offre": "aramsis_13",
+      "score": 0.2923
+    }
+  ],
+  "Profil_C": [
+    {
+      "id_offre": "aramsis_31",
+      "score": 0.3033
+    },
+    {
+      "id_offre": "aramsis_146",
+      "score": 0.3031
+    },
+    {
+      "id_offre": "aramsis_1",
+      "score": 0.2915
+    }
+  ]
+}

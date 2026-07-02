@@ -99,3 +99,54 @@ d'information métier. Comme je ne fais pas de lemmatisation, les verbes restent
 faute dans la donnée source ("de le scraping"), que le tokeniseur ne corrige pas. Pour un
 moteur basé sur les compétences ça reste acceptable, mais une liste de stop words métier
 enlèverait un peu de bruit.
+
+## Exercice 3
+
+Cet exercice suit le cours : l'indexation TF-IDF reprend les formules de CI8 (recherche
+d'information), et la recommandation par similarité cosinus vient de CI9.
+
+### Détail d'un calcul (mot "python")
+
+Je prends le mot "python" et l'offre `aramsis_4` où il apparaît une fois.
+
+- N = 150 (nombre total d'offres).
+- df = 24 (nombre d'offres qui contiennent "python").
+- IDF = log(N / df) = log(150 / 24) = log(6.25) = 1.8326.
+- Dans `aramsis_4`, tf = 1, donc TF-IDF = log(1 + tf) x IDF = log(2) x 1.8326
+  = 0.6931 x 1.8326 = 1.2702.
+
+C'est bien la valeur stockée dans `tfidf_index.json` pour `index["python"]["aramsis_4"]`.
+J'utilise le logarithme naturel et l'IDF du cours, log(N / df), sans constante ajoutée.
+
+### Analyse des résultats (Profil B)
+
+Le Profil B (NLP Specialist) est "python", "transformers", "nlp", "pytorch", "regex". Top 3
+obtenu :
+
+```json
+"Profil_B": [
+  {"id_offre": "aramsis_147", "score": 0.3329},
+  {"id_offre": "aramsis_58", "score": 0.3052},
+  {"id_offre": "aramsis_13", "score": 0.2923}
+]
+```
+
+Les descriptions brutes de ces trois offres :
+
+- `aramsis_147` (Architecte Cloud) : "... vous manipulerez scikit-learn, pytorch, nlp, python
+  pour extraire de la valeur de nos corpus textuels massifs ...". Contient pytorch, nlp,
+  python.
+- `aramsis_58` (Développeur Backend) : "... Stack technique exigée : transformers, pytorch,
+  kubernetes, nlp, spark, flask ...". Contient transformers, pytorch, nlp.
+- `aramsis_13` (Développeur Backend) : "... solutions basées sur transformers, python,
+  mongodb, nlp, fastapi ...". Contient transformers, python, nlp.
+
+Les recommandations sont pertinentes : chaque offre partage 3 des 5 compétences du profil, en
+particulier "nlp" et "pytorch"/"transformers" qui sont les mots vraiment spécifiques au métier
+visé. On voit aussi les limites du modèle. D'abord la compétence "regex" du profil n'apparaît
+dans aucune offre, elle ne contribue donc jamais au score. Ensuite les titres des offres
+(Architecte Cloud, Développeur Backend) ne reflètent pas le profil NLP : le moteur travaille
+sur le contenu de la description, pas sur l'intitulé, ce qui est correct mais peut surprendre.
+Enfin les scores restent autour de 0.30, ce qui est normal ici : les descriptions sont courtes
+et contiennent beaucoup de mots non techniques, donc le cosinus entre un profil de 5 mots et un
+document d'une vingtaine de tokens ne peut pas monter très haut.
