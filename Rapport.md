@@ -1,6 +1,6 @@
 # Rapport - Moteur de recommandation d'offres d'emploi
 
-## Exercice 1 : Collecte des données (Web Scraping)
+## Exercice 1 
 
 ### Méthodologie de ciblage
 
@@ -42,3 +42,60 @@ Les deux premières offres de `outputs/raw_jobs.json` :
   }
 ]
 ```
+
+## Exercice 2
+
+### Expression régulière
+
+Pour le salaire j'utilise une seule regex :
+
+```python
+m = re.search(r"(\d+)\s*(k)?", txt, re.IGNORECASE)
+val = int(m.group(1))
+if m.group(2):
+    val *= 1000
+```
+
+Le premier groupe `(\d+)` capture le nombre, et il n'y a qu'un seul nombre par chaîne donc
+pas d'ambiguïté. Le deuxième groupe `(k)?` est optionnel : si un `k` (ou `K`) suit le nombre,
+c'est que le montant est en milliers, donc je multiplie par 1000. Ça couvre les six formats
+présents dans mes données : `66k€`, `49 K euros`, `70900 euros`, `74200 €/an`, `60000 EUR`,
+`51900€`. Résultat : un entier annuel dans tous les cas (par exemple `66k€` et `66000 euros`
+donnent tous les deux 66000).
+
+### Choix des outils NLP
+
+J'ai utilisé spaCy avec le modèle français `fr_core_news_sm`. C'est l'outil vu en cours pour
+la normalisation : il fournit un tokeniseur français (il gère les élisions comme `l'`), une
+liste de mots vides via `token.is_stop`, et les attributs `token.is_alpha` / `token.is_punct`.
+Je garde uniquement les tokens qui sont alphabétiques et qui ne sont pas des mots vides, et je
+les passe en minuscules. `is_alpha` écarte déjà la ponctuation et les nombres, donc le filtre
+reste simple.
+
+### Analyse d'erreur
+
+Description originale de l'offre `aramsis_1` :
+
+> Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets
+> ambitieux. Au quotidien, vous manipulerez django, scala, fastapi, git pour extraire de la
+> valeur de nos corpus textuels massifs. La connaissance de le scraping web fera la
+> différence lors des entretiens.
+
+Tokens obtenus :
+
+```json
+["leader", "marché", "recrutons", "expert", "piloter", "nouveaux", "projets", "ambitieux",
+ "quotidien", "manipulerez", "django", "scala", "fastapi", "git", "extraire", "valeur",
+ "corpus", "textuels", "massifs", "connaissance", "scraping", "web", "fera", "différence",
+ "entretiens"]
+```
+
+Le nettoyage garde bien les compétences techniques importantes (`django`, `scala`, `fastapi`,
+`git`, `scraping`, `web`) et supprime les mots vides (`de`, `la`, `nous`, `vous`, `un`,
+`pour`, `au`). Ce n'est pas parfait : il reste des mots peu utiles pour la recommandation
+comme `leader`, `fera` ou `différence`, qui ne sont pas des mots vides mais n'apportent pas
+d'information métier. Comme je ne fais pas de lemmatisation, les verbes restent conjugués
+(`recrutons`, `manipulerez`) au lieu d'être ramenés à leur forme de base. On note aussi une
+faute dans la donnée source ("de le scraping"), que le tokeniseur ne corrige pas. Pour un
+moteur basé sur les compétences ça reste acceptable, mais une liste de stop words métier
+enlèverait un peu de bruit.
