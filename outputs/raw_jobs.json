@@ -1,0 +1,902 @@
+[
+  {
+    "id_offre": "aramsis_1",
+    "titre": "Développeur Backend",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Au quotidien, vous manipulerez django, scala, fastapi, git pour extraire de la valeur de nos corpus textuels massifs. La connaissance de le scraping web fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Package : 74200 €/an"
+  },
+  {
+    "id_offre": "aramsis_2",
+    "titre": "Data Analyst",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Le poste requiert une maîtrise absolue de mongodb, aws, gcp, api afin de garantir la scalabilité de nos services. Vous serez également amené à monter en compétence sur l'architecture microservices.",
+    "salaire_brut": "Rémunération : Rémunération : 60000 EUR"
+  },
+  {
+    "id_offre": "aramsis_3",
+    "titre": "Data Analyst",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur statistiques, nlp, scikit-learn. La connaissance de les méthodologies agiles fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 66k€"
+  },
+  {
+    "id_offre": "aramsis_4",
+    "titre": "Développeur Python",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Le poste requiert une maîtrise absolue de aws, transformers, python afin de garantir la scalabilité de nos services. La connaissance de le déploiement cloud fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 56k€"
+  },
+  {
+    "id_offre": "aramsis_5",
+    "titre": "Consultant BI",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Le poste requiert une maîtrise absolue de numpy, python, elasticsearch, fastapi, regex afin de garantir la scalabilité de nos services. Vous serez également amené à monter en compétence sur le DevOps.",
+    "salaire_brut": "Rémunération : 70900 euros"
+  },
+  {
+    "id_offre": "aramsis_6",
+    "titre": "Développeur Python",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous participerez à la refonte de notre système central. Stack technique exigée : transformers, java, pytorch, machine learning. Une première expérience avec l'analyse de réseau sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Package : 63600 €/an"
+  },
+  {
+    "id_offre": "aramsis_7",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Le poste requiert une maîtrise absolue de docker, statistiques, git, scikit-learn, gcp afin de garantir la scalabilité de nos services. Des notions en le DevOps sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 49 K euros"
+  },
+  {
+    "id_offre": "aramsis_8",
+    "titre": "Ingénieur Big Data",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant api, nlp, fastapi. Vous serez également amené à monter en compétence sur le déploiement cloud.",
+    "salaire_brut": "Rémunération : 44800 euros"
+  },
+  {
+    "id_offre": "aramsis_9",
+    "titre": "Data Analyst",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Au quotidien, vous manipulerez java, scala, scikit-learn, pytorch, pandas, numpy pour extraire de la valeur de nos corpus textuels massifs. La connaissance de l'analyse de réseau fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 51900€"
+  },
+  {
+    "id_offre": "aramsis_10",
+    "titre": "Consultant BI",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant kubernetes, statistiques, fastapi, docker, java, pandas. Une première expérience avec la visualisation de données sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 53k€"
+  },
+  {
+    "id_offre": "aramsis_11",
+    "titre": "Développeur Python",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous participerez à la refonte de notre système central. Stack technique exigée : api, hadoop, pytorch, transformers, machine learning. Vous serez également amené à monter en compétence sur la sécurité informatique.",
+    "salaire_brut": "Rémunération : 37k€"
+  },
+  {
+    "id_offre": "aramsis_12",
+    "titre": "Tech Lead Data",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur scala, statistiques, spacy, transformers. La connaissance de l'analyse de réseau fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 79 K euros"
+  },
+  {
+    "id_offre": "aramsis_13",
+    "titre": "Développeur Backend",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur transformers, python, mongodb, nlp, fastapi. Vous serez également amené à monter en compétence sur le déploiement cloud.",
+    "salaire_brut": "Rémunération : Package : 46400 €/an"
+  },
+  {
+    "id_offre": "aramsis_14",
+    "titre": "Architecte Cloud",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Le poste requiert une maîtrise absolue de scala, regex, python, fastapi, sql, numpy afin de garantir la scalabilité de nos services. La connaissance de la visualisation de données fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 63600€"
+  },
+  {
+    "id_offre": "aramsis_15",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous participerez à la refonte de notre système central. Stack technique exigée : nosql, elasticsearch, fastapi, sql, transformers, pytorch. Une première expérience avec le déploiement cloud sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 37400 euros"
+  },
+  {
+    "id_offre": "aramsis_16",
+    "titre": "Architecte Cloud",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Le poste requiert une maîtrise absolue de django, pytorch, machine learning afin de garantir la scalabilité de nos services. La connaissance de le déploiement cloud fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 41900 euros"
+  },
+  {
+    "id_offre": "aramsis_17",
+    "titre": "Data Analyst",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Au quotidien, vous manipulerez gcp, hadoop, numpy pour extraire de la valeur de nos corpus textuels massifs. La connaissance de le DevOps fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 39800 euros"
+  },
+  {
+    "id_offre": "aramsis_18",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous participerez à la refonte de notre système central. Stack technique exigée : hadoop, gcp, aws. Vous serez également amené à monter en compétence sur les méthodologies agiles.",
+    "salaire_brut": "Rémunération : 43700 euros"
+  },
+  {
+    "id_offre": "aramsis_19",
+    "titre": "Développeur Backend",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur docker, numpy, regex, java, kubernetes, pandas. Vous serez également amené à monter en compétence sur l'architecture microservices.",
+    "salaire_brut": "Rémunération : 39k€"
+  },
+  {
+    "id_offre": "aramsis_20",
+    "titre": "Ingénieur Big Data",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Au quotidien, vous manipulerez spacy, nlp, pytorch, scikit-learn pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur les expressions régulières.",
+    "salaire_brut": "Rémunération : 42100 euros"
+  },
+  {
+    "id_offre": "aramsis_21",
+    "titre": "Développeur Python",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Au quotidien, vous manipulerez numpy, statistiques, hadoop, gcp, spark, elasticsearch pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur le DevOps.",
+    "salaire_brut": "Rémunération : 38 K euros"
+  },
+  {
+    "id_offre": "aramsis_22",
+    "titre": "Architecte Cloud",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur machine learning, aws, docker, scikit-learn. La connaissance de le DevOps fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 78400 euros"
+  },
+  {
+    "id_offre": "aramsis_23",
+    "titre": "Data Analyst",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez spacy, kubernetes, mongodb, scikit-learn pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec l'architecture microservices sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 39k€"
+  },
+  {
+    "id_offre": "aramsis_24",
+    "titre": "Ingénieur Data & IA",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Le poste requiert une maîtrise absolue de api, hadoop, spacy afin de garantir la scalabilité de nos services. Une première expérience avec le scraping web sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 72k€"
+  },
+  {
+    "id_offre": "aramsis_25",
+    "titre": "Data Scientist",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous participerez à la refonte de notre système central. Stack technique exigée : regex, api, numpy. La connaissance de la visualisation de données fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Rémunération : 57700 EUR"
+  },
+  {
+    "id_offre": "aramsis_26",
+    "titre": "Développeur Python",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant spark, fastapi, numpy, elasticsearch, aws. Une première expérience avec la visualisation de données sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Rémunération : 63100 EUR"
+  },
+  {
+    "id_offre": "aramsis_27",
+    "titre": "Ingénieur Data & IA",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur numpy, sql, nlp. Une première expérience avec le scraping web sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Rémunération : 38000 EUR"
+  },
+  {
+    "id_offre": "aramsis_28",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous participerez à la refonte de notre système central. Stack technique exigée : hadoop, mongodb, sql, flask, git. Vous serez également amené à monter en compétence sur les méthodologies agiles.",
+    "salaire_brut": "Rémunération : Package : 68100 €/an"
+  },
+  {
+    "id_offre": "aramsis_29",
+    "titre": "Consultant BI",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur python, flask, scala, fastapi, mongodb, api. Une première expérience avec la visualisation de données sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 54600 euros"
+  },
+  {
+    "id_offre": "aramsis_30",
+    "titre": "Développeur Python",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant flask, statistiques, machine learning, spark, pandas, api. Vous serez également amené à monter en compétence sur la sécurité informatique.",
+    "salaire_brut": "Rémunération : 37400 euros"
+  },
+  {
+    "id_offre": "aramsis_31",
+    "titre": "Data Analyst",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant bash, git, python, java, spacy. Des notions en les méthodologies agiles sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 44 K euros"
+  },
+  {
+    "id_offre": "aramsis_32",
+    "titre": "Architecte Cloud",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant transformers, api, elasticsearch, aws, nosql. Vous serez également amené à monter en compétence sur le scraping web.",
+    "salaire_brut": "Rémunération : 74 K euros"
+  },
+  {
+    "id_offre": "aramsis_33",
+    "titre": "Data Scientist",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Au quotidien, vous manipulerez git, statistiques, flask, spark, java pour extraire de la valeur de nos corpus textuels massifs. La connaissance de l'architecture microservices fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Package : 57700 €/an"
+  },
+  {
+    "id_offre": "aramsis_34",
+    "titre": "Data Scientist",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant scikit-learn, transformers, numpy, django, docker. Une première expérience avec la visualisation de données sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 65k€"
+  },
+  {
+    "id_offre": "aramsis_35",
+    "titre": "Développeur Python",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur java, aws, numpy, nosql, sql, scikit-learn. Des notions en l'analyse de réseau sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 50k€"
+  },
+  {
+    "id_offre": "aramsis_36",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Le poste requiert une maîtrise absolue de sql, git, transformers, bash, mongodb, machine learning afin de garantir la scalabilité de nos services. La connaissance de le DevOps fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 70400 euros"
+  },
+  {
+    "id_offre": "aramsis_37",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant scala, kubernetes, pytorch, machine learning, java, python. Des notions en les expressions régulières sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 54 K euros"
+  },
+  {
+    "id_offre": "aramsis_38",
+    "titre": "Architecte Cloud",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur nlp, spacy, pandas. Vous serez également amené à monter en compétence sur les méthodologies agiles.",
+    "salaire_brut": "Rémunération : 59k€"
+  },
+  {
+    "id_offre": "aramsis_39",
+    "titre": "Développeur Backend",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez django, statistiques, nosql, transformers pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur l'analyse de réseau.",
+    "salaire_brut": "Rémunération : 54500 euros"
+  },
+  {
+    "id_offre": "aramsis_40",
+    "titre": "Data Analyst",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Au quotidien, vous manipulerez aws, sql, pytorch pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur l'analyse de réseau.",
+    "salaire_brut": "Rémunération : Package : 50300 €/an"
+  },
+  {
+    "id_offre": "aramsis_41",
+    "titre": "Développeur Backend",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous participerez à la refonte de notre système central. Stack technique exigée : numpy, hadoop, regex. La connaissance de l'architecture microservices fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Rémunération : 48900 EUR"
+  },
+  {
+    "id_offre": "aramsis_42",
+    "titre": "Tech Lead Data",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Au quotidien, vous manipulerez spacy, azure, nlp, bash pour extraire de la valeur de nos corpus textuels massifs. La connaissance de l'analyse de réseau fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 59k€"
+  },
+  {
+    "id_offre": "aramsis_43",
+    "titre": "Data Analyst",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant pytorch, spacy, nosql, numpy, sql. Des notions en la sécurité informatique sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Package : 55800 €/an"
+  },
+  {
+    "id_offre": "aramsis_44",
+    "titre": "Data Scientist",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant kubernetes, fastapi, scala, azure, bash. Vous serez également amené à monter en compétence sur les méthodologies agiles.",
+    "salaire_brut": "Rémunération : Package : 35900 €/an"
+  },
+  {
+    "id_offre": "aramsis_45",
+    "titre": "Développeur Python",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur spark, pandas, pytorch, numpy, scala. Des notions en le DevOps sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 59600€"
+  },
+  {
+    "id_offre": "aramsis_46",
+    "titre": "Data Analyst",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Au quotidien, vous manipulerez azure, git, pytorch, numpy, nlp, api pour extraire de la valeur de nos corpus textuels massifs. La connaissance de les méthodologies agiles fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Rémunération : 51600 EUR"
+  },
+  {
+    "id_offre": "aramsis_47",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant transformers, scikit-learn, gcp, machine learning. La connaissance de les méthodologies agiles fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 55500€"
+  },
+  {
+    "id_offre": "aramsis_48",
+    "titre": "Ingénieur Big Data",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous participerez à la refonte de notre système central. Stack technique exigée : hadoop, statistiques, kubernetes. La connaissance de l'analyse de réseau fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Package : 37800 €/an"
+  },
+  {
+    "id_offre": "aramsis_49",
+    "titre": "Data Analyst",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur machine learning, azure, bash. La connaissance de le déploiement cloud fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 44 K euros"
+  },
+  {
+    "id_offre": "aramsis_50",
+    "titre": "Data Analyst",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Au quotidien, vous manipulerez django, hadoop, java, scala pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur le scraping web.",
+    "salaire_brut": "Rémunération : Package : 51200 €/an"
+  },
+  {
+    "id_offre": "aramsis_51",
+    "titre": "Ingénieur Big Data",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous participerez à la refonte de notre système central. Stack technique exigée : hadoop, sql, python, bash, docker. La connaissance de le scraping web fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 73k€"
+  },
+  {
+    "id_offre": "aramsis_52",
+    "titre": "Data Analyst",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Au quotidien, vous manipulerez java, scala, fastapi, aws pour extraire de la valeur de nos corpus textuels massifs. La connaissance de les expressions régulières fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 65000 euros"
+  },
+  {
+    "id_offre": "aramsis_53",
+    "titre": "Data Scientist",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous participerez à la refonte de notre système central. Stack technique exigée : kubernetes, fastapi, flask, python, machine learning. Vous serez également amené à monter en compétence sur la sécurité informatique.",
+    "salaire_brut": "Rémunération : 80k€"
+  },
+  {
+    "id_offre": "aramsis_54",
+    "titre": "Ingénieur Data & IA",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant python, nosql, pandas. La connaissance de la sécurité informatique fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 38400 euros"
+  },
+  {
+    "id_offre": "aramsis_55",
+    "titre": "Développeur Python",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant nlp, docker, api. La connaissance de l'architecture microservices fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Package : 50900 €/an"
+  },
+  {
+    "id_offre": "aramsis_56",
+    "titre": "Développeur Python",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Au quotidien, vous manipulerez docker, numpy, machine learning pour extraire de la valeur de nos corpus textuels massifs. La connaissance de la visualisation de données fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 32000 euros"
+  },
+  {
+    "id_offre": "aramsis_57",
+    "titre": "Ingénieur Data & IA",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant docker, python, elasticsearch, scikit-learn, scala. Vous serez également amené à monter en compétence sur la visualisation de données.",
+    "salaire_brut": "Rémunération : 42k€"
+  },
+  {
+    "id_offre": "aramsis_58",
+    "titre": "Développeur Backend",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous participerez à la refonte de notre système central. Stack technique exigée : transformers, pytorch, kubernetes, nlp, spark, flask. Vous serez également amené à monter en compétence sur la sécurité informatique.",
+    "salaire_brut": "Rémunération : 50100€"
+  },
+  {
+    "id_offre": "aramsis_59",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant statistiques, fastapi, machine learning. La connaissance de le DevOps fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 48 K euros"
+  },
+  {
+    "id_offre": "aramsis_60",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Au quotidien, vous manipulerez docker, flask, transformers, spark pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec la visualisation de données sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 60100 euros"
+  },
+  {
+    "id_offre": "aramsis_61",
+    "titre": "Data Analyst",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant aws, java, gcp, bash, mongodb. La connaissance de le scraping web fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 57 K euros"
+  },
+  {
+    "id_offre": "aramsis_62",
+    "titre": "Ingénieur Big Data",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur spark, spacy, transformers, numpy, git, elasticsearch. Une première expérience avec la sécurité informatique sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 70100€"
+  },
+  {
+    "id_offre": "aramsis_63",
+    "titre": "Développeur Python",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Au quotidien, vous manipulerez fastapi, hadoop, git, nosql, kubernetes, regex pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur le DevOps.",
+    "salaire_brut": "Rémunération : Package : 75100 €/an"
+  },
+  {
+    "id_offre": "aramsis_64",
+    "titre": "Ingénieur Data & IA",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant scikit-learn, django, bash. Vous serez également amené à monter en compétence sur l'analyse de réseau.",
+    "salaire_brut": "Rémunération : 34700 euros"
+  },
+  {
+    "id_offre": "aramsis_65",
+    "titre": "Développeur Backend",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Le poste requiert une maîtrise absolue de pandas, git, kubernetes, nosql, gcp afin de garantir la scalabilité de nos services. La connaissance de le scraping web fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Package : 45300 €/an"
+  },
+  {
+    "id_offre": "aramsis_66",
+    "titre": "Développeur Python",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Le poste requiert une maîtrise absolue de gcp, nosql, docker, api afin de garantir la scalabilité de nos services. Une première expérience avec la sécurité informatique sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Rémunération : 59800 EUR"
+  },
+  {
+    "id_offre": "aramsis_67",
+    "titre": "Data Analyst",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Au quotidien, vous manipulerez docker, numpy, scikit-learn, python, git pour extraire de la valeur de nos corpus textuels massifs. La connaissance de la sécurité informatique fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 39600 euros"
+  },
+  {
+    "id_offre": "aramsis_68",
+    "titre": "Ingénieur Big Data",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous participerez à la refonte de notre système central. Stack technique exigée : transformers, bash, regex. La connaissance de l'architecture microservices fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 66700 euros"
+  },
+  {
+    "id_offre": "aramsis_69",
+    "titre": "Ingénieur Big Data",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous participerez à la refonte de notre système central. Stack technique exigée : nosql, bash, gcp, regex. Vous serez également amené à monter en compétence sur le scraping web.",
+    "salaire_brut": "Rémunération : 38800€"
+  },
+  {
+    "id_offre": "aramsis_70",
+    "titre": "Architecte Cloud",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur gcp, machine learning, sql, spark. La connaissance de la sécurité informatique fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 56k€"
+  },
+  {
+    "id_offre": "aramsis_71",
+    "titre": "Tech Lead Data",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur elasticsearch, django, nosql. Des notions en le déploiement cloud sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Rémunération : 42500 EUR"
+  },
+  {
+    "id_offre": "aramsis_72",
+    "titre": "Data Analyst",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous participerez à la refonte de notre système central. Stack technique exigée : elasticsearch, api, pytorch, nlp. La connaissance de les méthodologies agiles fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Package : 54500 €/an"
+  },
+  {
+    "id_offre": "aramsis_73",
+    "titre": "Développeur Python",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Le poste requiert une maîtrise absolue de fastapi, hadoop, scikit-learn afin de garantir la scalabilité de nos services. Une première expérience avec la visualisation de données sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Rémunération : 50200 EUR"
+  },
+  {
+    "id_offre": "aramsis_74",
+    "titre": "Développeur Python",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Le poste requiert une maîtrise absolue de java, machine learning, numpy, hadoop, spacy, nlp afin de garantir la scalabilité de nos services. La connaissance de la sécurité informatique fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Package : 80300 €/an"
+  },
+  {
+    "id_offre": "aramsis_75",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Le poste requiert une maîtrise absolue de regex, mongodb, machine learning afin de garantir la scalabilité de nos services. Des notions en le DevOps sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 65 K euros"
+  },
+  {
+    "id_offre": "aramsis_76",
+    "titre": "Ingénieur Big Data",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Le poste requiert une maîtrise absolue de transformers, fastapi, regex afin de garantir la scalabilité de nos services. Vous serez également amené à monter en compétence sur l'architecture microservices.",
+    "salaire_brut": "Rémunération : Rémunération : 43100 EUR"
+  },
+  {
+    "id_offre": "aramsis_77",
+    "titre": "Data Analyst",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur scikit-learn, gcp, api, fastapi. Une première expérience avec la visualisation de données sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 41400€"
+  },
+  {
+    "id_offre": "aramsis_78",
+    "titre": "Architecte Cloud",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant elasticsearch, java, api, machine learning, fastapi. La connaissance de les expressions régulières fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Package : 48200 €/an"
+  },
+  {
+    "id_offre": "aramsis_79",
+    "titre": "Consultant BI",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez mongodb, nosql, hadoop pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur la sécurité informatique.",
+    "salaire_brut": "Rémunération : 52300€"
+  },
+  {
+    "id_offre": "aramsis_80",
+    "titre": "Consultant BI",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Le poste requiert une maîtrise absolue de scikit-learn, kubernetes, django, spacy afin de garantir la scalabilité de nos services. La connaissance de le déploiement cloud fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 59k€"
+  },
+  {
+    "id_offre": "aramsis_81",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur api, nlp, docker, nosql, numpy. Des notions en la sécurité informatique sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 71k€"
+  },
+  {
+    "id_offre": "aramsis_82",
+    "titre": "Data Scientist",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur spark, scikit-learn, django. Des notions en l'architecture microservices sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 47100€"
+  },
+  {
+    "id_offre": "aramsis_83",
+    "titre": "Data Analyst",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Au quotidien, vous manipulerez aws, numpy, python, spacy pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur les expressions régulières.",
+    "salaire_brut": "Rémunération : Package : 48600 €/an"
+  },
+  {
+    "id_offre": "aramsis_84",
+    "titre": "Ingénieur Big Data",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous participerez à la refonte de notre système central. Stack technique exigée : aws, git, gcp, scala, scikit-learn. La connaissance de la sécurité informatique fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Rémunération : 63000 EUR"
+  },
+  {
+    "id_offre": "aramsis_85",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant azure, nlp, python, spark, regex, java. Des notions en le déploiement cloud sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Package : 39600 €/an"
+  },
+  {
+    "id_offre": "aramsis_86",
+    "titre": "Consultant BI",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant python, sql, pytorch, docker. Une première expérience avec le déploiement cloud sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 45k€"
+  },
+  {
+    "id_offre": "aramsis_87",
+    "titre": "Data Analyst",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Le poste requiert une maîtrise absolue de scikit-learn, scala, hadoop, fastapi, api afin de garantir la scalabilité de nos services. Une première expérience avec le DevOps sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 47k€"
+  },
+  {
+    "id_offre": "aramsis_88",
+    "titre": "Développeur Backend",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant docker, api, flask, java, hadoop, spark. La connaissance de la sécurité informatique fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 74 K euros"
+  },
+  {
+    "id_offre": "aramsis_89",
+    "titre": "Architecte Cloud",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Au quotidien, vous manipulerez numpy, scala, api, bash, azure pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec le scraping web sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Rémunération : 47700 EUR"
+  },
+  {
+    "id_offre": "aramsis_90",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant flask, git, api, docker. Des notions en l'analyse de réseau sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Rémunération : 45000 EUR"
+  },
+  {
+    "id_offre": "aramsis_91",
+    "titre": "Consultant BI",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Au quotidien, vous manipulerez bash, transformers, regex, scikit-learn pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec les expressions régulières sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Package : 46500 €/an"
+  },
+  {
+    "id_offre": "aramsis_92",
+    "titre": "Ingénieur Data & IA",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Le poste requiert une maîtrise absolue de flask, kubernetes, scala, azure, statistiques, hadoop afin de garantir la scalabilité de nos services. Une première expérience avec le scraping web sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 35000€"
+  },
+  {
+    "id_offre": "aramsis_93",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur elasticsearch, transformers, hadoop, api, git, regex. La connaissance de le scraping web fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 53k€"
+  },
+  {
+    "id_offre": "aramsis_94",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Le poste requiert une maîtrise absolue de django, regex, machine learning, kubernetes afin de garantir la scalabilité de nos services. Des notions en le scraping web sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Rémunération : 49800 EUR"
+  },
+  {
+    "id_offre": "aramsis_95",
+    "titre": "Développeur Backend",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous participerez à la refonte de notre système central. Stack technique exigée : fastapi, statistiques, docker, flask, nlp. Des notions en l'architecture microservices sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Rémunération : 42400 EUR"
+  },
+  {
+    "id_offre": "aramsis_96",
+    "titre": "Ingénieur Data & IA",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous participerez à la refonte de notre système central. Stack technique exigée : machine learning, regex, hadoop. Vous serez également amené à monter en compétence sur les expressions régulières.",
+    "salaire_brut": "Rémunération : 71800€"
+  },
+  {
+    "id_offre": "aramsis_97",
+    "titre": "Développeur Backend",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Le poste requiert une maîtrise absolue de nlp, pandas, nosql, pytorch, numpy afin de garantir la scalabilité de nos services. La connaissance de les méthodologies agiles fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 60500 euros"
+  },
+  {
+    "id_offre": "aramsis_98",
+    "titre": "Architecte Cloud",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez fastapi, java, pytorch, aws, sql pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec l'architecture microservices sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 35 K euros"
+  },
+  {
+    "id_offre": "aramsis_99",
+    "titre": "Développeur Backend",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Le poste requiert une maîtrise absolue de nosql, aws, scala, spark, kubernetes, bash afin de garantir la scalabilité de nos services. Des notions en le DevOps sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 71 K euros"
+  },
+  {
+    "id_offre": "aramsis_100",
+    "titre": "Développeur Backend",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous participerez à la refonte de notre système central. Stack technique exigée : python, spacy, machine learning. Des notions en l'analyse de réseau sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 52700€"
+  },
+  {
+    "id_offre": "aramsis_101",
+    "titre": "Tech Lead Data",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur kubernetes, bash, regex, pandas, flask, api. Une première expérience avec le scraping web sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 45k€"
+  },
+  {
+    "id_offre": "aramsis_102",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Le poste requiert une maîtrise absolue de kubernetes, java, pandas, elasticsearch, spark, docker afin de garantir la scalabilité de nos services. Vous serez également amené à monter en compétence sur les expressions régulières.",
+    "salaire_brut": "Rémunération : Rémunération : 72300 EUR"
+  },
+  {
+    "id_offre": "aramsis_103",
+    "titre": "Tech Lead Data",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez scala, docker, nosql pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec le scraping web sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Rémunération : 74000 EUR"
+  },
+  {
+    "id_offre": "aramsis_104",
+    "titre": "Développeur Backend",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur scala, spacy, elasticsearch, azure. Vous serez également amené à monter en compétence sur l'analyse de réseau.",
+    "salaire_brut": "Rémunération : 69900 euros"
+  },
+  {
+    "id_offre": "aramsis_105",
+    "titre": "Ingénieur Data & IA",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant aws, nlp, nosql, kubernetes. Des notions en les expressions régulières sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 59 K euros"
+  },
+  {
+    "id_offre": "aramsis_106",
+    "titre": "Consultant BI",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur machine learning, mongodb, statistiques, python. Une première expérience avec le scraping web sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Package : 47800 €/an"
+  },
+  {
+    "id_offre": "aramsis_107",
+    "titre": "Développeur Python",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous participerez à la refonte de notre système central. Stack technique exigée : scala, statistiques, java, nosql, machine learning, transformers. La connaissance de le scraping web fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 37900 euros"
+  },
+  {
+    "id_offre": "aramsis_108",
+    "titre": "Ingénieur Data & IA",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Au quotidien, vous manipulerez regex, gcp, pandas, python, hadoop pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec la visualisation de données sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 45300€"
+  },
+  {
+    "id_offre": "aramsis_109",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Au quotidien, vous manipulerez elasticsearch, scala, java, numpy pour extraire de la valeur de nos corpus textuels massifs. La connaissance de les expressions régulières fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 69 K euros"
+  },
+  {
+    "id_offre": "aramsis_110",
+    "titre": "Développeur Python",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Au quotidien, vous manipulerez scikit-learn, machine learning, docker pour extraire de la valeur de nos corpus textuels massifs. La connaissance de l'architecture microservices fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 37200 euros"
+  },
+  {
+    "id_offre": "aramsis_111",
+    "titre": "Consultant BI",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Au quotidien, vous manipulerez pandas, nlp, kubernetes, azure pour extraire de la valeur de nos corpus textuels massifs. La connaissance de le DevOps fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 45100€"
+  },
+  {
+    "id_offre": "aramsis_112",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Le poste requiert une maîtrise absolue de spacy, bash, aws, docker, scikit-learn, regex afin de garantir la scalabilité de nos services. Vous serez également amené à monter en compétence sur l'analyse de réseau.",
+    "salaire_brut": "Rémunération : 65 K euros"
+  },
+  {
+    "id_offre": "aramsis_113",
+    "titre": "Développeur Python",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous participerez à la refonte de notre système central. Stack technique exigée : flask, regex, bash, docker, statistiques. La connaissance de le scraping web fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Package : 62400 €/an"
+  },
+  {
+    "id_offre": "aramsis_114",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Le poste requiert une maîtrise absolue de scikit-learn, nlp, django, statistiques afin de garantir la scalabilité de nos services. Vous serez également amené à monter en compétence sur le DevOps.",
+    "salaire_brut": "Rémunération : Package : 62100 €/an"
+  },
+  {
+    "id_offre": "aramsis_115",
+    "titre": "Ingénieur Big Data",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur nlp, python, git. Vous serez également amené à monter en compétence sur le déploiement cloud.",
+    "salaire_brut": "Rémunération : 68500€"
+  },
+  {
+    "id_offre": "aramsis_116",
+    "titre": "Ingénieur Data & IA",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur flask, bash, hadoop, gcp, numpy. Vous serez également amené à monter en compétence sur la visualisation de données.",
+    "salaire_brut": "Rémunération : Package : 53900 €/an"
+  },
+  {
+    "id_offre": "aramsis_117",
+    "titre": "Tech Lead Data",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous participerez à la refonte de notre système central. Stack technique exigée : api, azure, sql, numpy, scikit-learn. Une première expérience avec l'analyse de réseau sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 68100€"
+  },
+  {
+    "id_offre": "aramsis_118",
+    "titre": "Ingénieur Data & IA",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Le poste requiert une maîtrise absolue de python, scikit-learn, transformers, sql afin de garantir la scalabilité de nos services. Des notions en la visualisation de données sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 55k€"
+  },
+  {
+    "id_offre": "aramsis_119",
+    "titre": "Architecte Cloud",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Le poste requiert une maîtrise absolue de flask, aws, scikit-learn, machine learning, python afin de garantir la scalabilité de nos services. Des notions en le DevOps sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Rémunération : 38300 EUR"
+  },
+  {
+    "id_offre": "aramsis_120",
+    "titre": "Architecte Cloud",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous participerez à la refonte de notre système central. Stack technique exigée : gcp, scala, django, pandas. Une première expérience avec l'analyse de réseau sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Package : 65700 €/an"
+  },
+  {
+    "id_offre": "aramsis_121",
+    "titre": "Architecte Cloud",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez machine learning, sql, gcp, fastapi, spark pour extraire de la valeur de nos corpus textuels massifs. Des notions en la visualisation de données sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 54 K euros"
+  },
+  {
+    "id_offre": "aramsis_122",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez hadoop, spacy, aws, numpy pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec les méthodologies agiles sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 58800 euros"
+  },
+  {
+    "id_offre": "aramsis_123",
+    "titre": "Ingénieur Data & IA",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur statistiques, mongodb, regex, scala, spark, nlp. Une première expérience avec le scraping web sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Rémunération : 34100 EUR"
+  },
+  {
+    "id_offre": "aramsis_124",
+    "titre": "Ingénieur Data & IA",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous participerez à la refonte de notre système central. Stack technique exigée : aws, scikit-learn, spacy, fastapi, django. Des notions en la visualisation de données sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 62000 euros"
+  },
+  {
+    "id_offre": "aramsis_125",
+    "titre": "Data Analyst",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant fastapi, django, azure, elasticsearch, transformers. La connaissance de les méthodologies agiles fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Rémunération : 41300 EUR"
+  },
+  {
+    "id_offre": "aramsis_126",
+    "titre": "Développeur Python",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur statistiques, spark, sql, pandas. La connaissance de la visualisation de données fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Package : 53800 €/an"
+  },
+  {
+    "id_offre": "aramsis_127",
+    "titre": "Développeur Python",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Le poste requiert une maîtrise absolue de hadoop, azure, java afin de garantir la scalabilité de nos services. Une première expérience avec la visualisation de données sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 55900 euros"
+  },
+  {
+    "id_offre": "aramsis_128",
+    "titre": "Ingénieur Data & IA",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Le poste requiert une maîtrise absolue de aws, gcp, api, mongodb, scikit-learn, scala afin de garantir la scalabilité de nos services. Une première expérience avec l'architecture microservices sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Package : 63200 €/an"
+  },
+  {
+    "id_offre": "aramsis_129",
+    "titre": "Développeur Python",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous participerez à la refonte de notre système central. Stack technique exigée : regex, elasticsearch, api, gcp, git, flask. Des notions en la visualisation de données sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Rémunération : 61900 EUR"
+  },
+  {
+    "id_offre": "aramsis_130",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur docker, azure, nosql, flask, aws, numpy. Une première expérience avec le scraping web sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Package : 53800 €/an"
+  },
+  {
+    "id_offre": "aramsis_131",
+    "titre": "Tech Lead Data",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant elasticsearch, nlp, sql, bash. La connaissance de les expressions régulières fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 36500 euros"
+  },
+  {
+    "id_offre": "aramsis_132",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant flask, transformers, machine learning, gcp, aws, pandas. Des notions en le scraping web sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Package : 53900 €/an"
+  },
+  {
+    "id_offre": "aramsis_133",
+    "titre": "Ingénieur Data & IA",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant pytorch, bash, aws, pandas. La connaissance de les expressions régulières fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 63 K euros"
+  },
+  {
+    "id_offre": "aramsis_134",
+    "titre": "Consultant BI",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Vous participerez à la refonte de notre système central. Stack technique exigée : nosql, bash, api, numpy, nlp, python. Des notions en l'analyse de réseau sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 80100€"
+  },
+  {
+    "id_offre": "aramsis_135",
+    "titre": "Architecte Cloud",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Au quotidien, vous manipulerez regex, mongodb, flask, pandas, transformers, nosql pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec l'architecture microservices sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 55k€"
+  },
+  {
+    "id_offre": "aramsis_136",
+    "titre": "Consultant BI",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur hadoop, spacy, fastapi, bash, docker, flask. Vous serez également amené à monter en compétence sur la visualisation de données.",
+    "salaire_brut": "Rémunération : 74k€"
+  },
+  {
+    "id_offre": "aramsis_137",
+    "titre": "Consultant BI",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur machine learning, numpy, azure, bash, nlp. Des notions en le scraping web sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Package : 53500 €/an"
+  },
+  {
+    "id_offre": "aramsis_138",
+    "titre": "Ingénieur Data & IA",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur scala, statistiques, java, pytorch, kubernetes. Vous serez également amené à monter en compétence sur le DevOps.",
+    "salaire_brut": "Rémunération : 36400 euros"
+  },
+  {
+    "id_offre": "aramsis_139",
+    "titre": "Développeur Backend",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Au quotidien, vous manipulerez spark, spacy, sql, machine learning, hadoop pour extraire de la valeur de nos corpus textuels massifs. La connaissance de l'analyse de réseau fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 53200€"
+  },
+  {
+    "id_offre": "aramsis_140",
+    "titre": "Tech Lead Data",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Au quotidien, vous manipulerez bash, kubernetes, sql, mongodb, spark pour extraire de la valeur de nos corpus textuels massifs. Des notions en la sécurité informatique sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 62 K euros"
+  },
+  {
+    "id_offre": "aramsis_141",
+    "titre": "Développeur Backend",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez scala, statistiques, fastapi, elasticsearch pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur le déploiement cloud.",
+    "salaire_brut": "Rémunération : Rémunération : 65700 EUR"
+  },
+  {
+    "id_offre": "aramsis_142",
+    "titre": "Ingénieur Big Data",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant docker, machine learning, regex, django, bash, spacy. Des notions en le déploiement cloud sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 33k€"
+  },
+  {
+    "id_offre": "aramsis_143",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Au quotidien, vous manipulerez kubernetes, mongodb, scikit-learn, azure pour extraire de la valeur de nos corpus textuels massifs. La connaissance de le DevOps fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 45600€"
+  },
+  {
+    "id_offre": "aramsis_144",
+    "titre": "Tech Lead Data",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Au quotidien, vous manipulerez spacy, nosql, scikit-learn, hadoop, regex pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur le DevOps.",
+    "salaire_brut": "Rémunération : 51k€"
+  },
+  {
+    "id_offre": "aramsis_145",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous participerez à la refonte de notre système central. Stack technique exigée : aws, spacy, pandas, regex, api. La connaissance de les expressions régulières fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 64600 euros"
+  },
+  {
+    "id_offre": "aramsis_146",
+    "titre": "Data Scientist",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur kubernetes, python, git, api, elasticsearch, java. Vous serez également amené à monter en compétence sur la visualisation de données.",
+    "salaire_brut": "Rémunération : 63 K euros"
+  },
+  {
+    "id_offre": "aramsis_147",
+    "titre": "Architecte Cloud",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez scikit-learn, pytorch, nlp, python pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec le DevOps sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 75 K euros"
+  },
+  {
+    "id_offre": "aramsis_148",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Au quotidien, vous manipulerez fastapi, elasticsearch, nosql, gcp pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec les méthodologies agiles sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 79k€"
+  },
+  {
+    "id_offre": "aramsis_149",
+    "titre": "Développeur Python",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant pandas, bash, numpy. La connaissance de les méthodologies agiles fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 39100 euros"
+  },
+  {
+    "id_offre": "aramsis_150",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant gcp, statistiques, fastapi, api. Une première expérience avec le déploiement cloud sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Package : 56100 €/an"
+  }
+]
